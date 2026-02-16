@@ -92,11 +92,12 @@ class OnlineSalesRegisterCollector:
     @staticmethod
     def get_telephone_number(telephone_number): 
             
-        if type(telephone_number) in (float, str):
+        if type(telephone_number) != int:   
             raise ValueError('Необходимо ввести цифры')   
         
         if len(str(telephone_number)) > 10:
             raise ValueError('Необходимо ввести 10 цифр после "+7"')
         
-        return print(f'+7{telephone_number}')
-        
+        return print(f'+7{telephone_number}')   
+    
+  
